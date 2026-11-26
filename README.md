@@ -1,10 +1,6 @@
 # LEVEL33
 
-Landing page for LEVEL33, an independent shirt brand.
+Landing page for LEVEL33 graphic tees. Live at https://shane-stevens-git.github.io/Level33/
 
-Plain HTML/CSS: open `index.html` in a browser, or view it live through GitHub Pages.
-
-## Next up
-- Real product photos (each design alone and on a shirt)
-- Names and prices for each design
-- Hook up email signup and checkout
+- Add or edit shirts in `products.js` (photos go in `photos/`)
+- Logo and hero GIFs are in `gif/`
